@@ -12,6 +12,7 @@ html {
 
 body {
   font-size: 1.6rem;
+  background-image: url(/img/background.jpg);
 }
 
 img {
@@ -19,4 +20,42 @@ img {
 }
 
 
+header{
+  background-color: #000
+}
+
+header ul{
+  display: flex;
+  text-align: right;
+  justify-content: end;
+  text-decoration: none;
+  list-style: none;
+  font-size: 2rem;
+  gap: 2rem;
+  color: #fff;
+  
+}
+.manga{
+  margin-left: 9rem;
+}
+
+
+.productos{
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+
+footer{
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+footer h4{
+  font-size: 2.4rem;
+}
 
