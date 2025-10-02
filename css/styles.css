@@ -1,0 +1,115 @@
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+main{
+  background-color: #fff;
+  margin-left: 20rem;
+  margin-right: 20rem;
+}
+body {
+  font-size: 1.6rem;
+  background-image: url(/img/background.jpg);
+}
+
+img {
+  max-width: 100%;
+}
+.slamdunk, 
+.blogcover{
+  display: flex;
+  justify-content: space-evenly;
+  background-color: lightcyan;
+  border-radius: .9rem;
+  margin-top: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+
+}
+.slamdunk img{
+  width: 20%;
+  gap: 2rem;
+  
+}
+
+.Slam, .cover{
+  width: 80%;
+  gap: 2rem;
+  margin-left: 2rem;
+}
+
+
+.blog h2{
+  text-align: center;
+}
+
+.blog1, .blog2{
+  text-align: center;
+  display: flex;
+  align-items: center;
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+
+.blogcover img{ 
+  width: 20%;
+  gap: 2rem;
+
+}
+
+.nosotros{
+  text-align: center;
+  
+  
+}
+
+.nosotros p{
+  font-size: 1.6rem;
+  
+}
+
+.contactos form{
+  display: flex;  
+  flex-direction: column;
+  max-width: 60rem;
+  margin: auto;
+}
+
+.contactos label{
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.contactos input {
+  padding: 1rem;
+  font-size: 1.6rem;
+  border-color: #ccc;
+  border-radius: .5rem;
+}
+
+.contactos textarea{
+  padding: 1rem;
+  font-size: 1.6rem;
+  border-color: #ccc;
+  border-radius: .5rem;
+}
+.titulo{
+  text-align: center;
+}
+
+.contactos button{
+  background-color: black;
+  color: #fff;
+  margin-top: 1rem;
+}
+
+button:hover{
+  background-color: #333;
+}
